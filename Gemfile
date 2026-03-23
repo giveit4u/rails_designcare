@@ -67,7 +67,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "meta-tags", "~> 2.22"
+gem "meta-tags", "~> 2.23"
 gem "dotenv-rails", "~> 3.2"
 
 gem "bcrypt", "~> 3.1"
